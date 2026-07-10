@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Curry House | Ultra-Premium South Indian Dining</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@400;600&family=Inter:wght@400;500;600&family=EB+Garamond:wght@400&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Playfair+Display:wght@100..900&display=swap" rel="stylesheet"/>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-bright": "#3a3939",
+                    "secondary-container": "#474743",
+                    "on-secondary-fixed-variant": "#474743",
+                    "on-tertiary-fixed-variant": "#83242a",
+                    "surface-variant": "#353434",
+                    "tertiary": "#ffb3b1",
+                    "on-primary": "#313030",
+                    "on-primary-fixed": "#1c1b1b",
+                    "surface-dim": "#141313",
+                    "surface-container-high": "#2b2a2a",
+                    "error": "#ffb4ab",
+                    "on-primary-container": "#817f7f",
+                    "secondary-fixed-dim": "#c8c6c2",
+                    "inverse-primary": "#5f5e5e",
+                    "primary-container": "#161616",
+                    "outline": "#8e9192",
+                    "on-tertiary-container": "#cd5c5e",
+                    "on-surface-variant": "#c4c7c7",
+                    "tertiary-fixed": "#ffdad8",
+                    "primary-fixed": "#e5e2e1",
+                    "surface-container-lowest": "#0e0e0e",
+                    "inverse-on-surface": "#313030",
+                    "secondary-fixed": "#e5e2dd",
+                    "tertiary-container": "#360005",
+                    "secondary": "#c8c6c2",
+                    "surface-container-low": "#1c1b1b",
+                    "primary-fixed-dim": "#c8c6c5",
+                    "surface": "#141313",
+                    "outline-variant": "#444748",
+                    "on-secondary-fixed": "#1c1c19",
+                    "tertiary-fixed-dim": "#ffb3b1",
+                    "surface-container": "#201f1f",
+                    "background": "#141313",
+                    "on-surface": "#e5e2e1",
+                    "on-tertiary-fixed": "#410007",
+                    "primary": "#c8c6c5",
+                    "on-tertiary": "#630c16",
+                    "on-secondary-container": "#b7b5b0",
+                    "on-error-container": "#ffdad6",
+                    "surface-container-highest": "#353434",
+                    "inverse-surface": "#e5e2e1",
+                    "surface-tint": "#c8c6c5",
+                    "on-error": "#690005",
+                    "error-container": "#93000a",
+                    "on-background": "#e5e2e1",
+                    "on-primary-fixed-variant": "#474746",
+                    "on-secondary": "#31302d",
+                    "burnt-gold": "#CFA35B"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "section-gap-lg": "120px",
+                    "stack-md": "24px",
+                    "gutter": "24px",
+                    "stack-sm": "12px",
+                    "section-gap-md": "80px",
+                    "container-padding": "40px",
+                    "stack-lg": "48px"
+            },
+            "fontFamily": {
+                    "display-lg": ["Playfair Display"],
+                    "headline-xl": ["Playfair Display"],
+                    "button-text": ["Poppins"],
+                    "subheading-lg": ["EB Garamond"],
+                    "body-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "headline-lg": ["Playfair Display"],
+                    "label-caps": ["Inter"],
+                    "display-lg-mobile": ["Playfair Display"]
+            },
+            "fontSize": {
+                    "display-lg": ["84px", {"lineHeight": "96px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-xl": ["56px", {"lineHeight": "68px", "fontWeight": "600"}],
+                    "button-text": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "subheading-lg": ["24px", {"lineHeight": "32px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-lg": ["40px", {"lineHeight": "48px", "fontWeight": "500"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.15em", "fontWeight": "600"}],
+                    "display-lg-mobile": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.01em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { background-color: #141313; color: #e5e2e1; }
+        .glass-nav { backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border-bottom: 1px solid rgba(207, 163, 91, 0.2); }
+        .reveal { opacity: 0; transform: translateY(30px); transition: all 0.8s cubic-bezier(0.22, 1, 0.36, 1); }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+        .gilded-border { border: 1px solid #CFA35B; }
+        .gold-glow:hover { box-shadow: 0 0 15px rgba(207, 163, 91, 0.4); }
+        .masonry { column-count: 1; column-gap: 1.5rem; }
+        @media (min-width: 768px) { .masonry { column-count: 2; } }
+        @media (min-width: 1024px) { .masonry { column-count: 3; } }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
+    </style>
+</head>
+<body class="selection:bg-burnt-gold selection:text-white overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 glass-nav shadow-xl dark:shadow-surface-dim">
+<div class="flex justify-between items-center px-container-padding py-4 max-w-full mx-auto">
+<div class="font-display-lg text-display-lg-mobile md:text-headline-lg text-on-surface uppercase tracking-tighter">
+                The Curry House
+            </div>
+<div class="hidden md:flex items-center gap-stack-lg">
+<a class="font-button-text text-button-text text-primary border-b-2 border-primary pb-1" href="#">Home</a>
+<a class="font-button-text text-button-text text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Menu</a>
+<a class="font-button-text text-button-text text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Live Counters</a>
+<a class="font-button-text text-button-text text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Dining</a>
+<a class="font-button-text text-button-text text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Gallery</a>
+<a class="font-button-text text-button-text text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">About</a>
+</div>
+<button class="bg-[#CFA35B] text-on-primary font-button-text text-button-text px-8 py-3 rounded-none uppercase tracking-widest hover:scale-105 active:scale-95 transition-all duration-300 gold-glow">
+                Reserve Table
+            </button>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative h-screen flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-1000 scale-105" data-alt="A cinematic, low-angle evening shot of a luxury restaurant facade in Chennai, with warm golden lights illuminating dark architectural details and a sleek, modern entryway. The sky is a deep twilight blue, and the atmosphere is quiet and sophisticated, embodying an ultra-premium editorial dining style with high-contrast shadows and glowing highlights." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC_Eei-3gILADWEbeqfqjmJMDQmSE7OPGwytO_ILK7bFE_TonK7rAk2YGvmc2-4YEJmf1vhOY7LArhbWMFqq9c4qBIxDd6HYiLZjDS8Av61CIp4DsaIjw__Ek_KSxhaPowK-WmSq7df5Vg8pmtdxT9NreKTG8s1T99OBi_9rrrTdzZvLDgH0qoCJhlilyOF41YZdx3c1jscOKOWcAObXLNoHkWIxi46PyGVVqUhzny-7TztTs_AppMFN6TV6VF64Kkf1x6vS7VtR98')">
+<div class="absolute inset-0 bg-black/60 backdrop-blur-[2px]"></div>
+</div>
+<div class="relative z-10 text-center px-container-padding max-w-5xl reveal">
+<div class="flex items-center justify-center gap-2 mb-stack-md">
+<span class="text-burnt-gold font-semibold tracking-[0.3em] uppercase text-xs">4.8 Rating • Chennai's Finest</span>
+</div>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-white mb-stack-md leading-tight">
+                The Taste of Tradition.<br/>Served with Luxury.
+            </h1>
+<p class="font-subheading-lg text-subheading-lg text-on-surface-variant mb-stack-lg max-w-2xl mx-auto italic">
+                Authentic South Indian Cuisine, Signature Appams, Tandoori Specialties, and Family Dining Experience.
+            </p>
+<div class="flex flex-col md:flex-row gap-gutter justify-center items-center">
+<button class="bg-burnt-gold text-white font-button-text text-button-text px-10 py-4 uppercase tracking-[0.1em] hover:scale-105 transition-all gold-glow min-w-[200px]">
+                    Reserve Table
+                </button>
+<button class="gilded-border text-burnt-gold font-button-text text-button-text px-10 py-4 uppercase tracking-[0.1em] hover:bg-burnt-gold hover:text-white transition-all min-w-[200px]">
+                    View Menu
+                </button>
+</div>
+</div>
+<!-- Scroll Indicator -->
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 animate-bounce">
+<span class="text-[10px] uppercase tracking-widest text-on-surface-variant">Scroll</span>
+<span class="material-symbols-outlined text-burnt-gold">keyboard_double_arrow_down</span>
+</div>
+</section>
+<!-- Luxury Story Section -->
+<section class="py-section-gap-lg px-container-padding max-w-7xl mx-auto overflow-hidden">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-section-gap-md items-center">
+<div class="lg:col-span-7 reveal">
+<div class="relative group">
+<div class="absolute -inset-4 border border-burnt-gold/30 translate-x-4 translate-y-4 transition-transform group-hover:translate-x-2 group-hover:translate-y-2"></div>
+<img class="w-full aspect-[4/5] object-cover relative z-10 grayscale hover:grayscale-0 transition-all duration-700 shadow-2xl" data-alt="Close-up editorial food photography of vibrant South Indian spices and fresh ingredients like curry leaves, turmeric, and coconut arranged artistically on a dark stone surface. The lighting is moody and dramatic, with a shallow depth of field focusing on the rich textures and colors, creating an atmosphere of culinary artistry and fresh authenticity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnc1YptbD8OgEDBP7n9kV54czT3ewa0RpZ6oez1CqmT2CX36qgZiL5pdmP7V-23uicPYYlMLeYAZvBAj_UTMjz3TUN-F6NYNrnLfyIKZC06vwd1CA6duf6-n5q-ALuNx49nGUGvB8dZOLhQ0zY1kZnRYAM8QodcT6MeEbyyd_U_Fdy4456s1HBaZj0Y-NFdxOuIfwBaEckIPidYLEy4jsH2j3fYeD-erN356XHzKHCJRzxrsNRf0GSs8PQPQuwsb7TbU2NeVWY02c"/>
+</div>
+</div>
+<div class="lg:col-span-5 reveal" style="transition-delay: 200ms">
+<h3 class="text-burnt-gold font-label-caps text-label-caps mb-stack-sm uppercase">Our Heritage</h3>
+<h2 class="font-headline-xl text-headline-xl text-on-surface mb-stack-md">Where Tradition Meets Modern Dining</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-stack-lg leading-relaxed">
+                    At The Curry House, we celebrate the soul of South Indian culinary heritage. Every dish is a tribute to time-honored family recipes, elevated with contemporary flair. 
+                </p>
+<p class="font-body-md text-body-md text-on-surface-variant/80 mb-stack-lg">
+                    From the aromatic whispers of fresh-ground masalas to the warmth of our hospitality, we invite you to an atmosphere that feels like home, yet whispers of luxury. We source only the finest regional ingredients to ensure every bite is an authentic journey through the spice routes of the South.
+                </p>
+<div class="pt-stack-md border-t border-burnt-gold/20">
+<span class="font-display-lg text-headline-lg italic text-burnt-gold">The Curry House Team</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Signature Experiences (Bento Style) -->
+<section class="py-section-gap-lg bg-surface-container-lowest">
+<div class="px-container-padding max-w-7xl mx-auto">
+<div class="text-center mb-section-gap-md reveal">
+<h2 class="font-headline-xl text-headline-xl text-white mb-stack-sm">Signature Experiences</h2>
+<div class="w-24 h-px bg-burnt-gold mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Card 1 -->
+<div class="reveal group relative overflow-hidden bg-surface-container rounded-none shadow-2xl">
+<div class="aspect-[3/4] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A live South Indian appam station in a high-end restaurant kitchen. A chef is skillfully swirling a thin, lacy appam in a traditional hopper pan over a gentle flame. Golden lighting catches the steam and the crisp edges of the appam, set against a dark, minimalist background with premium copper utensils." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcP7xizvNhyhSthjZ5VyQp-lFiLgMzqDC7UKKeJVjyzYjE6-BVbR5DEfV4thv5zdaYHYMmmvlWJcIBgx8M2hqv_UI8hkecOQNdoEtuCcjDYZy26XGU38-yyGj4J2dIVbNgpLNl9Uusw8DAd1ZtfAzpwzM7G9Hl5BARzkZI_kj5GmaW3sAFF67fXpbpJA9yjBw6Kejya24rytjyVpTqtuVikdW09gDMjhcOooI1MF1fDU69zlwJnwO8psIPBxDGII2flN-j8OuMexo"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent p-stack-lg flex flex-col justify-end">
+<div class="h-px w-12 bg-burnt-gold mb-stack-sm transition-all duration-500 group-hover:w-full"></div>
+<h4 class="font-headline-lg text-headline-lg text-white mb-2">Live Appam Counter</h4>
+<p class="text-on-surface-variant font-body-md opacity-0 group-hover:opacity-100 transition-opacity duration-500">Witness the craft of paper-thin, lacy appams served steaming hot.</p>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="reveal group relative overflow-hidden bg-surface-container rounded-none shadow-2xl" style="transition-delay: 150ms">
+<div class="aspect-[3/4] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A dramatic close-up of a traditional clay tandoor oven interior with glowing red embers and skewers of marinated meats and breads being cooked to perfection. The scene is filled with warmth, firelight, and a sense of artisanal culinary expertise, framed within a sleek modern kitchen environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUMbDtIaAtg6_SOKa2xWhJgA2zA4HTQKRQMPAWJrZGpf4-gxW8Qe8QRoCUpxdsqzD6iOOcMZpnYIg1BogvTw0g1rHauqcnvhS3hvddiq7NWKtgfZYhSpcjpYyNlfimDi5Rqbmk5Ee8oufpScjnJULFXdx4kdnTE_MXxluoIMQ97ecIT8y7lTig3VUWY_Z0i27yA-dLdscMl3iAAyH4-TrAB2y0EcS31iZOvbTVW_PMJb9uAj5GGxNpP7wiaAq_ozsgvHVWT-t18BU"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent p-stack-lg flex flex-col justify-end">
+<div class="h-px w-12 bg-burnt-gold mb-stack-sm transition-all duration-500 group-hover:w-full"></div>
+<h4 class="font-headline-lg text-headline-lg text-white mb-2">Live Tandoor</h4>
+<p class="text-on-surface-variant font-body-md opacity-0 group-hover:opacity-100 transition-opacity duration-500">Infused with smoke and tradition, our tandoori delights are charred to perfection.</p>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="reveal group relative overflow-hidden bg-surface-container rounded-none shadow-2xl" style="transition-delay: 300ms">
+<div class="aspect-[3/4] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A luxury presentation of a signature mutton dish served in an ornate, dark ceramic bowl. Succulent pieces of meat are coated in a rich, dark brown masala, garnished with micro-greens and a drizzle of clarified butter. The table setting includes heavy linen, polished silver, and soft candlelight, conveying an ultra-premium dining mood." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4VdUfyEVGWppf6NgvSrchoqfs6FnVD8SD5uheq_l0d-WZM28qqhw6D8mcsGburdDYK5QV_lSOzcQ9Im94ueShBFJ6pKwhcVPTQo2fAqxEYrqlivZnqWeAvfLdppLFP4BvrWDQCPdgiHKcsewMiF70h43skfXqXExgjrsWGQITDDi0rVh9VE3C0uwQuCoYLxdSDnF-3XB6NFyTF_lkxJM1O2YcLIrpX9uTZtQTKtVA6PsKUWsYzbuhTCjqVYp8vs6WBJ63iq2zhn0"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent p-stack-lg flex flex-col justify-end">
+<div class="h-px w-12 bg-burnt-gold mb-stack-sm transition-all duration-500 group-hover:w-full"></div>
+<h4 class="font-headline-lg text-headline-lg text-white mb-2">Premium Mutton Specials</h4>
+<p class="text-on-surface-variant font-body-md opacity-0 group-hover:opacity-100 transition-opacity duration-500">Slow-cooked delicacies that melt in your mouth, crafted for the true connoisseur.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Menu -->
+<section class="py-section-gap-lg px-container-padding bg-surface">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-section-gap-md reveal">
+<div>
+<h3 class="text-burnt-gold font-label-caps text-label-caps mb-stack-sm uppercase tracking-[.3em]">The Selection</h3>
+<h2 class="font-headline-xl text-headline-xl text-white">Featured Menu</h2>
+</div>
+<a class="font-button-text text-button-text text-burnt-gold border-b border-burnt-gold hover:opacity-70 transition-opacity pb-1" href="#">View Full Menu</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-stack-lg">
+<!-- Item 1 -->
+<div class="reveal group bg-surface-container-low p-stack-md transition-all hover:bg-surface-container-high border border-transparent hover:border-burnt-gold/20 shadow-2xl">
+<div class="overflow-hidden mb-stack-md h-64">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A beautifully plated Ghee Podi Thattu Idly, featuring fluffy white steamed rice cakes dusted with bright red spice mix (podi) and a generous pool of golden melted ghee. Served on a dark green banana leaf over a black slate plate, styled for a gourmet food magazine." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOouEcZg_z2QbbQ22sgRFaW6PEP_EUhKMCWcFINkKqCMLNaiF3vKuZA2NZQKsEMKy6HNzWS0pRPUq82pNQbamceabgbYyo2PTBoAyE3CzOQiWbz4m89iCcPO7Qz6KHIf80Z2U1QpdYR7cufibmuQAQ1HB0-2QUvWsg4joJeqbV8CHp1YiC3a8P-591peRyij7unitl7oQxmUlXy-RFo1bHl7nDghbTJnsYCWbQ-2HuXuGZ8rvgWFepz_g3dSWtz9IfgKAzv9EzW8s"/>
+</div>
+<div class="flex justify-between items-start mb-2">
+<h5 class="font-headline-lg text-subheading-lg text-on-surface">Ghee Podi Thattu Idly</h5>
+<span class="text-burnt-gold font-semibold">₹185</span>
+</div>
+<p class="font-body-md text-on-surface-variant mb-stack-md h-12 line-clamp-2">Soft steamed cakes topped with house-blend gun powder and golden ghee.</p>
+<button class="w-full gilded-border text-burnt-gold font-button-text text-button-text py-3 uppercase tracking-widest hover:bg-burnt-gold hover:text-white transition-all">Order</button>
+</div>
+<!-- Item 2 -->
+<div class="reveal group bg-surface-container-low p-stack-md transition-all hover:bg-surface-container-high border border-transparent hover:border-burnt-gold/20 shadow-2xl" style="transition-delay: 100ms">
+<div class="overflow-hidden mb-stack-md h-64">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Authentic Madurai Mutton Chukka presented in a rustic yet elegant copper vessel. The mutton pieces are dark, intensely spiced, and glistening with rich oils, garnished with fried curry leaves and slivered coconut. Soft side lighting highlights the texture of the dish against a dark, moody background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDeGBKTh2Otzja6sd3jNfPPVCu-DsyX12SBF5XrJdfMwb2EXqoIQoBk7dmXmYAPgd3SPFCUZwob1R_dPne_NQ7zRZNe53q8BRw-elywhSQwKXlKBNzrxovoW8rwMvK6155YwwFjIQjx7zNuL7-ORFxxdXY3pgtJpb9gHCw8BBmLnXN5aK_d_Q5cN1rZxXRQzhErxFffv6Jx2Uws71sm-ReXtq3I_nDvzgFTc-aKGoRdeBAD36AfK83zD9KuIRjg11ewEaM5F5l0fCA"/>
+</div>
+<div class="flex justify-between items-start mb-2">
+<h5 class="font-headline-lg text-subheading-lg text-on-surface">Madurai Mutton Chukka</h5>
+<span class="text-burnt-gold font-semibold">₹420</span>
+</div>
+<p class="font-body-md text-on-surface-variant mb-stack-md h-12 line-clamp-2">A spicy, dry-roasted mutton preparation from the heart of Madurai.</p>
+<button class="w-full gilded-border text-burnt-gold font-button-text text-button-text py-3 uppercase tracking-widest hover:bg-burnt-gold hover:text-white transition-all">Order</button>
+</div>
+<!-- Item 3 -->
+<div class="reveal group bg-surface-container-low p-stack-md transition-all hover:bg-surface-container-high border border-transparent hover:border-burnt-gold/20 shadow-2xl" style="transition-delay: 200ms">
+<div class="overflow-hidden mb-stack-md h-64">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Street-style Chicken Kothu Parotta elevated for fine dining. Shreddred flaky parottas mixed with spicy chicken, eggs, and aromatic salna, served in a contemporary ceramic bowl with a garnish of fresh coriander and a side of chilled onion raita. Cinematic, high-contrast lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQtC9H2eVDkuxy_npfUYfzIY_vr698fP93Ov3CiJjPhnKjCSsnuPr0t1tZBdgQXa-30bNkG8wIYcApn-krxblwnM-hJ9_Y_Rt029tRrCdB2bicHYysQmraCxKFVjnEvIhMDV_AH10j3bV7vx4eSIrztikfjdJyqCb4ruCPvJRumNRgmhZ3zd0efzy92JadbrAIMZ1_Yj7g5Q6Py8DDcsHBCqrVh9AfqL3z1jIcx_N2G8QOTDrGZ1ZB6s-L1V571ZJTjNVG5_NChTA"/>
+</div>
+<div class="flex justify-between items-start mb-2">
+<h5 class="font-headline-lg text-subheading-lg text-on-surface">Chicken Kothu Parotta</h5>
+<span class="text-burnt-gold font-semibold">₹345</span>
+</div>
+<p class="font-body-md text-on-surface-variant mb-stack-md h-12 line-clamp-2">Flaky parotta shredded and tossed with aromatic spices and tender chicken.</p>
+<button class="w-full gilded-border text-burnt-gold font-button-text text-button-text py-3 uppercase tracking-widest hover:bg-burnt-gold hover:text-white transition-all">Order</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Chef Recommendation (Aggressive Asymmetry) -->
+<section class="py-section-gap-lg overflow-hidden bg-surface-container-lowest">
+<div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-0 items-center">
+<div class="lg:col-span-8 reveal">
+<div class="relative h-[600px] lg:h-[800px]">
+<img class="w-full h-full object-cover" data-alt="A stunning, hero-shot of the restaurant's signature dish, a whole roasted spiced fish or a complex platter, presented with dramatic steam and golden lighting on a long, dark communal table. The background is blurred, showing the sophisticated, dimly lit interior of the restaurant with hints of warm amber light and premium textures." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCritfT5DO_RMYEBzV7mLHpF3ilah8LR8Rx2N_7ALPbBhqGogjnDiDdBKAA271RVLZxQ8lyVEE7AcAN71jCtRn0w8qqvmDLtF5R3jfJMb_ieg7qTTRVbYDA676KrLoYXjm6k54jLuxCIXiYT8xOy3vXABeup3ZWkdCB9iutJafSh18OEwLfYqbi57l9YOmqI9aP7y_tKBbEmLyjzi4C6pWVqcGjTDn0IQHRzSX6XwUb2aUsRaXNVhRAgo3FVKrWD1-A6_kakrrrT5c"/>
+<div class="absolute inset-0 bg-gradient-to-r from-transparent to-surface-container-lowest lg:block hidden"></div>
+</div>
+</div>
+<div class="lg:col-span-4 px-container-padding -mt-20 lg:mt-0 lg:-ml-20 relative z-20 reveal" style="transition-delay: 300ms">
+<div class="bg-surface-container p-stack-lg shadow-2xl border-l-4 border-burnt-gold">
+<span class="inline-block bg-burnt-gold text-white font-label-caps text-xs px-4 py-1 mb-stack-md">Chef's Signature</span>
+<h2 class="font-headline-xl text-headline-xl text-white mb-stack-md">The Royal Thali</h2>
+<p class="font-body-lg text-on-surface-variant mb-stack-lg italic">
+                        "A symphony of 14 unique South Indian delicacies, curated to give you a royal experience of our heritage in a single sitting."
+                    </p>
+<button class="bg-burnt-gold text-white font-button-text text-button-text px-10 py-4 uppercase tracking-[0.2em] w-full hover:scale-105 transition-all gold-glow">
+                        Discover the Experience
+                    </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Choose Us -->
+<section class="py-section-gap-lg px-container-padding bg-surface">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<div class="reveal p-stack-lg bg-surface-container-low border border-outline-variant/30 hover:border-burnt-gold transition-colors duration-500 group">
+<span class="material-symbols-outlined text-4xl text-burnt-gold mb-stack-md group-hover:scale-110 transition-transform">eco</span>
+<h4 class="font-headline-lg text-subheading-lg mb-2 text-white">Fresh Ingredients</h4>
+<p class="font-body-md text-on-surface-variant">Sourced daily from local organic farms to maintain peak flavor.</p>
+</div>
+<div class="reveal p-stack-lg bg-surface-container-low border border-outline-variant/30 hover:border-burnt-gold transition-colors duration-500 group" style="transition-delay: 100ms">
+<span class="material-symbols-outlined text-4xl text-burnt-gold mb-stack-md group-hover:scale-110 transition-transform">restaurant_menu</span>
+<h4 class="font-headline-lg text-subheading-lg mb-2 text-white">Authentic Recipes</h4>
+<p class="font-body-md text-on-surface-variant">Three generations of family recipes preserved with integrity.</p>
+</div>
+<div class="reveal p-stack-lg bg-surface-container-low border border-outline-variant/30 hover:border-burnt-gold transition-colors duration-500 group" style="transition-delay: 200ms">
+<span class="material-symbols-outlined text-4xl text-burnt-gold mb-stack-md group-hover:scale-110 transition-transform">fireplace</span>
+<h4 class="font-headline-lg text-subheading-lg mb-2 text-white">Live Cooking</h4>
+<p class="font-body-md text-on-surface-variant">Experience the theater of culinary arts at our live counters.</p>
+</div>
+<div class="reveal p-stack-lg bg-surface-container-low border border-outline-variant/30 hover:border-burnt-gold transition-colors duration-500 group" style="transition-delay: 300ms">
+<span class="material-symbols-outlined text-4xl text-burnt-gold mb-stack-md group-hover:scale-110 transition-transform">groups</span>
+<h4 class="font-headline-lg text-subheading-lg mb-2 text-white">Family Dining</h4>
+<p class="font-body-md text-on-surface-variant">Warm, spacious environments designed for your precious moments.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Ambience Gallery -->
+<section class="py-section-gap-lg px-container-padding bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-section-gap-md reveal">
+<h2 class="font-headline-xl text-headline-xl text-white mb-stack-sm">The Ambience</h2>
+<p class="font-subheading-lg text-burnt-gold italic">A visual journey through our space</p>
+</div>
+<div class="masonry space-y-6">
+<div class="reveal break-inside-avoid">
+<img class="w-full grayscale hover:grayscale-0 transition-all duration-700 shadow-xl" data-alt="A wide-angle editorial shot of The Curry House interior, featuring dark teak wood furniture, warm recessed lighting, and elegant South Indian motifs on the walls. The atmosphere is sophisticated and quiet, with a focus on premium textures like velvet upholstery and polished stone floors." src="https://lh3.googleusercontent.com/aida-public/AB6AXuARBsSud9Cvcs302H3d6dadvy-pQAyc_019Thf7lX1596ynhI6hryN84KopwmctiPci92zdlHV9HjN4e2EgsIkEydcO-qJg6C278R47gTQ6s1soyngRorn7atd2znGcd4F9dnuEqSJ9xFg_Ws9UYSzoEOihdlZRP3FsvX7ESOGHBGzxWjb4fkzZfHb4R0ki4wfhYHM2YvQuk3x72bvL6jsXtQYfK0yn057l9w5jrjpxcgDrPx5ZEZO-bO-R-sIeDDLuzikyJjZP39w"/>
+</div>
+<div class="reveal break-inside-avoid" style="transition-delay: 100ms">
+<img class="w-full grayscale hover:grayscale-0 transition-all duration-700 shadow-xl" data-alt="A close-up of a premium table setting with polished brass cutlery, a silk runner, and a single candle in a minimalist holder. The soft glow reflects off the fine porcelain plates, set against the dark, moody background of the restaurant's evening dining room." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzS-SJ7J85WPVqkJhcgJ3S_5Ql_IGmhZ38Lhba9ds9MZJ1lKjBjGJwSyI0Uejlsa3oMel1v_ZXn2yLff8kBsmGFf0US3TuGywT5hON-cTEUv0OFdwkoCmW75RclaFAegslUeQyqC-M-BU1G4iG7v-92RoVRuXuQdabM0GEvb-RAqbB-cV40s83J6B1WyOxeojoGYqSKf19rrJG4j3t6l-nK71vRDA-lT2Fg4T39EMlo9tj9zK8LLFadiLRCK_SDWWS85mCkXSJ3D8"/>
+</div>
+<div class="reveal break-inside-avoid" style="transition-delay: 200ms">
+<img class="w-full grayscale hover:grayscale-0 transition-all duration-700 shadow-xl" data-alt="An action shot of the live cooking station with a chef expertly tossing spices in a pan, with dramatic flares of fire and sparks. The motion is captured with a slight blur to emphasize the energy and passion of the kitchen, set in a sleek, high-end environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDq5DK7_L9j7AWmTzSU5D1xHsSmoWysJT3YdqEKSOmGiZigLELQnhzjT2P3o4jzQlhbQdZOES-uz3s3SzqGDGvpydUv_71krqWBCCrdvFAvJzTFzB1Dlj4zVc-HsamyxEtZ4kckLYrDt2TTk5g5yuLOWQgx2XVG_93LmTTla-XVoYKlNuoWsnxL_hUQDHhPu2ybmO-Dq4nH9pWyxPmXVmgGTtdNqd1rfLV6_F-zCduXNem30OxqwiHyKAiQyu9DhA9PE63miqI5uNQ"/>
+</div>
+<div class="reveal break-inside-avoid" style="transition-delay: 300ms">
+<img class="w-full grayscale hover:grayscale-0 transition-all duration-700 shadow-xl" data-alt="A peaceful corner of the restaurant featuring a plush booth, a low-hanging designer light fixture, and a view of a curated indoor garden with tropical plants. The lighting is warm and inviting, perfect for an intimate evening meal." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZH_gYejtMOMBr9uP4QNdjtwlM4FlfS9jTG9CqJOKt2ouEzRuPQebtI32yeWLqtU8_28Z8HV2xEZBxdXiPDQ4mC2btSouC6Ia-l_ZNsOVX3ztFn2xBMe3OF3Wt2H6aDkNvAb-d_78wdU9oSFoTPt5ICO28v938vcdyTHwfW4HejR4i0n4vx1V4WLdFDcqS8u8uVmG7HWvrZnjmztGHxqL3MTgHQJjm40SVn9obaidkmyGIwPdETisuF5FGKL7LHHCk4dcBgd3lY3Q"/>
+</div>
+<div class="reveal break-inside-avoid" style="transition-delay: 400ms">
+<img class="w-full grayscale hover:grayscale-0 transition-all duration-700 shadow-xl" data-alt="A collection of traditional South Indian architectural details integrated into a modern design, like carved wooden pillars and brass lamps, presented in a clean, minimalist editorial style with ample whitespace and soft lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAik8iMgbufqpVw-f6zjndcjBY2FlUtTrlc3fIGpD8CieilyUPCQzW62BZMAj-f4PmYVozg6X9q-0BMFn-ZH1dmlStcNlE_vjxF1Qy6zNIcfU_1f0oWE1DGCMXcI_SO1bZ4GGTlSShUt7Bv7meSTmIh1_ebJjhWxnRzn88itr0Sqa4id9hVtMoORTwwMD9OUrlWLtsuN7LYsNyNxWIZBb-bLPv3SUh3NmfRSX8jkyKl_9t0d7x_VOL-h1Ua7Vse-KPUoYZCn_fIKpk"/>
+</div>
+<div class="reveal break-inside-avoid" style="transition-delay: 500ms">
+<img class="w-full grayscale hover:grayscale-0 transition-all duration-700 shadow-xl" data-alt="The exterior entrance of the restaurant at night, with a glowing logo of The Curry House and a valet stand under elegant warm spotlights. The mood is welcoming and high-end, signaling a luxury dining experience." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxfaGVQQ-aSj5GaU0VBY9DLl4paPMw9oasn0wbMSspuTqNLMX4BWhI5eSNwZ72-FTl12yG2RLF084gBzL3Q5dqW6BJGjo0YUJtfYcrTx01jr0TBmMiUBvorSPMXECeuG-n-1-COaXqpGRHrLy9oYbP2fDRv2-iGVfmre0K9ajWQQNnIP4kVxmDmFijtsN83fs6EEVrjwdSqdFt6UsDjgqbxaRKMN6kHBOObGk18T0VrBoZ3Rh-dxxwzH9u5ln6PLjcs8h8Fvf_oaA"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="py-section-gap-lg bg-surface relative overflow-hidden">
+<div class="absolute top-0 right-0 p-stack-lg opacity-10">
+<span class="material-symbols-outlined text-[200px] text-burnt-gold">format_quote</span>
+</div>
+<div class="max-w-4xl mx-auto px-container-padding text-center relative z-10 reveal">
+<div class="mb-stack-lg">
+<div class="flex justify-center gap-1 mb-stack-sm">
+<span class="material-symbols-outlined text-burnt-gold" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-burnt-gold" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-burnt-gold" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-burnt-gold" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-burnt-gold" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<blockquote class="font-display-lg text-display-lg-mobile md:text-headline-xl text-white italic leading-tight mb-stack-md">
+                    "An unparalleled journey into the heart of South Indian flavors. The ambiance is as exquisite as the Appams. A true gem in Chennai."
+                </blockquote>
+<cite class="font-label-caps text-burnt-gold not-italic uppercase tracking-[.4em]">Arjun Kapoor • Food Critic</cite>
+</div>
+</div>
+</section>
+<!-- Location Split -->
+<section class="py-section-gap-lg bg-surface-container-lowest overflow-hidden">
+<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2">
+<div class="p-container-padding flex flex-col justify-center reveal">
+<h3 class="text-burnt-gold font-label-caps text-label-caps mb-stack-sm uppercase">Visit Us</h3>
+<h2 class="font-headline-xl text-headline-xl text-white mb-stack-lg">Locate The Curry House</h2>
+<div class="space-y-stack-md">
+<div class="flex items-start gap-gutter">
+<span class="material-symbols-outlined text-burnt-gold mt-1">location_on</span>
+<div>
+<p class="font-body-lg text-white font-semibold">Address</p>
+<p class="font-body-md text-on-surface-variant">Manapakkam Main Road, Manapakkam,<br/>Chennai, Tamil Nadu 600125</p>
+</div>
+</div>
+<div class="flex items-start gap-gutter">
+<span class="material-symbols-outlined text-burnt-gold mt-1">schedule</span>
+<div>
+<p class="font-body-lg text-white font-semibold">Opening Hours</p>
+<p class="font-body-md text-on-surface-variant">Mon - Sun: 12:00 PM - 3:30 PM,<br/>7:00 PM - 11:00 PM</p>
+</div>
+</div>
+<div class="flex items-start gap-gutter">
+<span class="material-symbols-outlined text-burnt-gold mt-1">call</span>
+<div>
+<p class="font-body-lg text-white font-semibold">Contact</p>
+<p class="font-body-md text-on-surface-variant">+91 44 2233 4455<br/>reservations@thecurryhouse.com</p>
+</div>
+</div>
+</div>
+</div>
+<div class="h-[450px] lg:h-auto reveal" style="transition-delay: 200ms">
+<div class="w-full h-full grayscale hover:grayscale-0 transition-all duration-1000">
+<!-- Placeholder for Map -->
+<div class="w-full h-full bg-surface-bright flex items-center justify-center relative overflow-hidden" data-location="Manapakkam, Chennai" style="">
+<div class="absolute inset-0 opacity-20">
+<!-- Artistic map pattern using data URL or pattern -->
+<div class="w-full h-full bg-[radial-gradient(#CFA35B_1px,transparent_1px)] [background-size:20px_20px]"></div>
+</div>
+<div class="text-center z-10">
+<span class="material-symbols-outlined text-6xl text-burnt-gold mb-stack-sm">map</span>
+<p class="text-on-surface-variant uppercase tracking-[.2em] text-sm">Chennai Map View</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest dark:bg-surface-container-lowest w-full pt-section-gap-md pb-stack-lg border-t border-outline-variant">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-container-padding max-w-7xl mx-auto">
+<div class="md:col-span-1">
+<div class="font-display-lg text-headline-lg text-on-surface mb-stack-md">The Curry House</div>
+<p class="font-body-md text-on-surface-variant opacity-80">Refining the art of South Indian dining since 2012.</p>
+</div>
+<div>
+<h6 class="text-primary font-semibold mb-stack-md uppercase tracking-widest text-xs">Navigation</h6>
+<ul class="space-y-stack-sm font-body-md text-on-surface-variant">
+<li><a class="hover:text-primary transition-colors duration-200" href="#">Menu</a></li>
+<li><a class="hover:text-primary transition-colors duration-200" href="#">Gallery</a></li>
+<li><a class="hover:text-primary transition-colors duration-200" href="#">About</a></li>
+</ul>
+</div>
+<div>
+<h6 class="text-primary font-semibold mb-stack-md uppercase tracking-widest text-xs">Help & Legal</h6>
+<ul class="space-y-stack-sm font-body-md text-on-surface-variant">
+<li><a class="hover:text-primary transition-colors duration-200" href="#">Contact</a></li>
+<li><a class="hover:text-primary transition-colors duration-200" href="#">Reservations</a></li>
+<li><a class="hover:text-primary transition-colors duration-200" href="#">Privacy Policy</a></li>
+</ul>
+</div>
+<div>
+<h6 class="text-primary font-semibold mb-stack-md uppercase tracking-widest text-xs">Newsletter</h6>
+<p class="font-body-md text-on-surface-variant mb-stack-md">Join for exclusive culinary events.</p>
+<div class="flex border-b border-burnt-gold/50 py-2">
+<input class="bg-transparent border-none focus:ring-0 text-white flex-grow font-body-md" placeholder="Email Address" type="email"/>
+<button class="text-burnt-gold material-symbols-outlined">arrow_forward</button>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-container-padding mt-section-gap-md pt-stack-md border-t border-outline-variant/30 text-center">
+<p class="font-body-md text-body-md text-on-surface-variant opacity-60">
+                © 2024 The Curry House, Manapakkam, Chennai. All Rights Reserved.
+            </p>
+</div>
+</footer>
+<script>
+        // Reveal on scroll logic
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Simple parallax effect for hero
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const heroBg = document.querySelector('.scale-105');
+            if (heroBg) {
+                heroBg.style.transform = `scale(1.05) translateY(${scrolled * 0.4}px)`;
+            }
+        });
+    </script>
+</body></html>
